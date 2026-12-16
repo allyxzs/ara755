@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#201a14"/>
+<rect x="30" y="26" width="760" height="408" rx="14" fill="#3a2f22" stroke="#171208" stroke-width="3"/>
+<rect x="46" y="42" width="728" height="376" rx="10" fill="#4a3b28"/>
+<circle cx="190" cy="150" r="86" fill="#2a2118" stroke="#c8b28a" stroke-width="4"/>
+<circle cx="190" cy="150" r="58" fill="none" stroke="#6e5636" stroke-width="16"/>
+<circle cx="228.6" cy="171.1" r="17" fill="#171208" stroke="#c8b28a" stroke-width="2"/>
+<circle cx="152.4" cy="172.9" r="17" fill="#171208" stroke="#c8b28a" stroke-width="2"/>
+<circle cx="189.0" cy="106.0" r="17" fill="#171208" stroke="#c8b28a" stroke-width="2"/>
+<circle cx="190" cy="150" r="11" fill="#c8b28a"/>
+<text x="190" y="258" text-anchor="middle" font-family="monospace" font-size="14" letter-spacing="4" fill="#e8d9b8">GRAVADA</text>
+<circle cx="630" cy="150" r="86" fill="#2a2118" stroke="#c8b28a" stroke-width="4"/>
+<circle cx="630" cy="150" r="58" fill="none" stroke="#6e5636" stroke-width="16"/>
+<circle cx="668.6" cy="171.1" r="17" fill="#171208" stroke="#c8b28a" stroke-width="2"/>
+<circle cx="592.4" cy="172.9" r="17" fill="#171208" stroke="#c8b28a" stroke-width="2"/>
+<circle cx="629.0" cy="106.0" r="17" fill="#171208" stroke="#c8b28a" stroke-width="2"/>
+<circle cx="630" cy="150" r="11" fill="#c8b28a"/>
+<text x="630" y="258" text-anchor="middle" font-family="monospace" font-size="14" letter-spacing="4" fill="#e8d9b8">REPLAY</text>
+<path d="M190 236 L330 292 L490 292 L630 236" fill="none" stroke="#120d08" stroke-width="7"/>
+<rect x="368" y="278" width="84" height="30" rx="5" fill="#8a8f94" stroke="#565b60" stroke-width="2"/>
+<text x="410" y="298" text-anchor="middle" font-family="monospace" font-size="13" fill="#171208">CABEÇA</text>
+<text x="410" y="76" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#f2e4c4">ARA 755 · Gravador de APIs</text>
+<text x="410" y="102" text-anchor="middle" font-family="monospace" font-size="15" fill="#c8b28a">2 iguais · 3 divergentes · 1 ausentes · 1 novas · 7 segredos mascarados</text>
+<rect x="90.0" y="387.0" width="36.3" height="15.0" fill="#c8b28a"/>
+<rect x="132.7" y="387.5" width="36.3" height="14.5" fill="#b3392e"/>
+<text x="129.5" y="379.0" text-anchor="middle" font-size="15" fill="#e0655a">✕</text>
+<text x="129.5" y="418" text-anchor="middle" font-family="monospace" font-size="10" fill="#e8d9b8">/produtos</text>
+<rect x="196.7" y="391.0" width="36.3" height="11.0" fill="#c8b28a"/>
+<rect x="239.3" y="390.5" width="36.3" height="11.5" fill="#b3392e"/>
+<text x="236.1" y="418" text-anchor="middle" font-family="monospace" font-size="10" fill="#e8d9b8">/produtos/7</text>
+<rect x="303.3" y="377.9" width="36.3" height="24.1" fill="#c8b28a"/>
+<rect x="346.0" y="379.2" width="36.3" height="22.8" fill="#b3392e"/>
+<text x="342.8" y="369.9" text-anchor="middle" font-size="15" fill="#e0655a">✕</text>
+<text x="342.8" y="418" text-anchor="middle" font-family="monospace" font-size="10" fill="#e8d9b8">/pedidos</text>
+<rect x="410.0" y="389.8" width="36.3" height="12.2" fill="#c8b28a"/>
+<rect x="452.7" y="390.0" width="36.3" height="12.0" fill="#b3392e"/>
+<text x="449.5" y="418" text-anchor="middle" font-family="monospace" font-size="10" fill="#e8d9b8">/clientes/3</text>
+<rect x="516.7" y="392.0" width="36.3" height="10.0" fill="#c8b28a"/>
+<text x="556.1" y="384.0" text-anchor="middle" font-size="15" fill="#e0655a">✕</text>
+<text x="556.1" y="418" text-anchor="middle" font-family="monospace" font-size="10" fill="#e8d9b8">/carrinho/9</text>
+<rect x="623.3" y="342.0" width="36.3" height="60.0" fill="#c8b28a"/>
+<rect x="666.0" y="370.5" width="36.3" height="31.5" fill="#b3392e"/>
+<text x="662.8" y="334.0" text-anchor="middle" font-size="15" fill="#e0655a">✕</text>
+<text x="662.8" y="418" text-anchor="middle" font-family="monospace" font-size="10" fill="#e8d9b8">/relatorios/vendas</text>
+<text x="90" y="338" font-family="monospace" font-size="12" fill="#c8b28a">■ duração gravada</text>
+<text x="250" y="338" font-family="monospace" font-size="12" fill="#e0655a">■ duração no replay · ✕ divergiu</text>
+</svg>
